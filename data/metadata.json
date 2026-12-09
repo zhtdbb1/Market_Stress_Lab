@@ -1,0 +1,44 @@
+{
+  "source": "https://mba.tuck.dartmouth.edu/pages/faculty/Ken.French/data_library.html",
+  "source_vintage": "October 2026 CRSP release",
+  "splits": {
+    "train": [
+      19800101,
+      20121231
+    ],
+    "validation": [
+      20130101,
+      20161231
+    ],
+    "test": [
+      20170101,
+      20241231
+    ]
+  },
+  "annualized_vol_threshold": 0.1873920873356404,
+  "trailing_selloff_threshold": -0.05,
+  "lookback_sessions": 21,
+  "horizon_sessions": 63,
+  "best_epoch": 13,
+  "window_counts": {
+    "train": {
+      "normal": 1262,
+      "high_volatility": 238,
+      "selloff": 153
+    },
+    "validation": {
+      "normal": 840,
+      "high_volatility": 57,
+      "selloff": 49
+    },
+    "test": {
+      "normal": 1345,
+      "high_volatility": 438,
+      "selloff": 167
+    }
+  },
+  "archive_sha256": {
+    "factors.zip": "22ddbe90cb8a14084074524f6c5c2b7d64f79ae31c7575143cefc0e68e0199fa",
+    "industries.zip": "0c26ec29d943a559afe70205947e7053ab5d97687c808dea7da5fb0958c76d08"
+  }
+}
